@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e237-campaign-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e237-campaign-2026-11-25/",
+   "decision_id": "fd_0693aa26feae43539502f329",
+   "ip_flagged": 0,
+   "merkle_root": "3a30916024f136a9d4872f4ee9722a814c644358457007580faa6c7493887b1e",
+   "seal_label": "OMEGA-000000171",
+   "seal_number": 171,
+   "sealed_at": "2026-11-25T00:46:57Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e237_campaign_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e237.campaign_verify.v1\", \"checks\": 28, \"passed\": 28, \"failed\": []}"
+  }
+ }
+}

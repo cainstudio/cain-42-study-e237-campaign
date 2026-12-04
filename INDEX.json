@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e237-campaign-2026-11-25",
+  "seal": "OMEGA-000000171",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T00:46:57Z",
+  "sealed_merkle_root": "3a30916024f136a9d4872f4ee9722a814c644358457007580faa6c7493887b1e",
+  "root_matches": true,
+  "study_verdict": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+ }
+]

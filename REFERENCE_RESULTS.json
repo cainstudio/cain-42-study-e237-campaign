@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e237-campaign-2026-11-25",
+   "seal": "OMEGA-000000171",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_e237_campaign_offline.py",
+   "tail": "{\"schema\": \"cain42.e237.campaign_verify.v1\", \"checks\": 29, \"passed\": 29, \"failed\": []}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.14
+  }
+ ]
+}
